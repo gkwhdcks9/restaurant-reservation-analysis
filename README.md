@@ -62,3 +62,9 @@
 
 - [상세 분석 · 지표 정의 · 한계](docs/analysis.md)
 - [근거 자료와 공개 범위](docs/sources.md)
+
+### 코드와 실행 결과
+
+최종 보고서의 구간별 예약·취소 건수로 분모 변경의 영향을 계산합니다.
+
+[실행 방법과 그래프](reproduce/) · [Python](reproduce/run.py) · [출력](reproduce/result.txt) · [SQL](reproduce/metric.sql)
